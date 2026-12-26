@@ -81,5 +81,6 @@ This package contains rules to validate a webpack bundle.
 - [entry-download-time-limits](docs/rules/entry-download-time-limits.md) - Ensure that the download time of entrypoints is not over the limit
 - [no-modules-deopts](docs/rules/no-modules-deopts.md) - Ensures that bundle doesn't have modules with deoptimization
 - [no-packages-dups](docs/rules/no-packages-dups.md) - Ensures that bundle hasn't package duplicates
+- [no-unstable-packages](docs/rules/no-unstable-packages.md) - Reports bundled packages with prerelease versions
 - [restricted-modules](docs/rules/restricted-modules.md) - Ensures that bundle doesn't use specified modules
 - [restricted-packages](docs/rules/restricted-packages.md) - Ensures that bundle doesn't use specified packages
